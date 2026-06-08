@@ -18,7 +18,7 @@ public class Moto extends Vehiculo{
 
     @Override
     public void Transportar() {
-          System.out.println("La moto transporta productos pequeños rápidamente en áreas urbanas.");
+          System.out.println("La moto transporta productos pequenos rapidamente en areas urbanas.");
         
     }
    

@@ -17,11 +17,11 @@ public class ExampleVehiculo {
 
         System.out.println("Distancias de los vehiculos: ");
 
-        System.out.println("Carro: " +carro.CalcularDistancia(70)+ " km");
+        System.out.println("Carro: " +carro.getCalcularDistancia(70)+ " km");
 
-        System.out.println("Moto: " + moto.CalcularDistancia(200, 2)+ " km");
+        System.out.println("Moto: " + moto.getCalcularDistancia(200, 2)+ " km");
 
-        System.out.println("Avión: " + avión.CalcularDistancia(900, 3, 0.9)+ " km");
+        System.out.println("Avion: " + avión.getCalcularDistancia(900, 3, 0.9)+ " km");
 
         System.out.println("Transporte: ");
 

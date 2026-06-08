@@ -19,17 +19,17 @@ public abstract class Vehiculo {
     }
    
     
-    public double CalcularDistancia (double Velocidad ){
+    public double getCalcularDistancia (double Velocidad ){
         return Velocidad * 1;
     }
     
 
-    public double CalcularDistancia( double Velocidad, double Tiempo){
+    public double getCalcularDistancia( double Velocidad, double Tiempo){
         return Velocidad * Tiempo;
     }
     
     
-    public double CalcularDistancia(double Velocidad , double Tiempo, double Eficiencia ){
+    public double getCalcularDistancia(double Velocidad , double Tiempo, double Eficiencia ){
         return Velocidad * Tiempo * Eficiencia;
     }
     

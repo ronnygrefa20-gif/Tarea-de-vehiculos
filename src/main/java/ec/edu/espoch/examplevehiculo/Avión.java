@@ -17,7 +17,7 @@ public class Avión extends Vehiculo{
 
     @Override
     public void Transportar() {
-         System.out.println("El avión transporta productos grandes o internacionales de forma rápida por aire.");
+         System.out.println("El avion transporta productos grandes o internacionales de forma rapida por aire.");
     }
         
     
